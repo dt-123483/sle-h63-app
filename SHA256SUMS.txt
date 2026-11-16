@@ -1,0 +1,2 @@
+a8cc32e4ae2657b2b320c23c38f64cf5dc8beb34554eb965d6a9727eba21fe5c  DEC-SLE-Android-2.4.60.apk
+943903db1bf2531be718d9c29392f81a32c88abdff5840df366cbc68ced8d770  release-manifest.json

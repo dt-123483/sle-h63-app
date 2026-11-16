@@ -1,0 +1,38 @@
+{
+  "applicationId": "com.decsle.doorlock",
+  "versionName": "2.4.60",
+  "versionCode": 2004060,
+  "builtAtBeijing": "2026-11-16 18:07:01+08:00",
+  "apk": "DEC-SLE-Android-2.4.60.apk",
+  "apkSha256": "a8cc32e4ae2657b2b320c23c38f64cf5dc8beb34554eb965d6a9727eba21fe5c",
+  "signed": true,
+  "signerCertificateSha256": "4e8ddd0f65115441603b8a918a0880af580402a04ed8c9b1e5beec262dc726c7",
+  "applicationFlags": {
+    "debuggable": false,
+    "testOnly": false,
+    "allowBackup": false
+  },
+  "tests": {
+    "tests": 68,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lintErrors": 0,
+  "lintWarnings": 44,
+  "embeddedFirmware": false,
+  "packagedSigningMaterials": false,
+  "signatureExit": 0,
+  "dependencyVerification": "strict",
+  "dependencyResolution": "offline-existing-verified-cache",
+  "deviceOperations": false,
+  "bytes": 7895831,
+  "minSdk": 26,
+  "targetSdk": 36,
+  "publishedPlatforms": [
+    "Android"
+  ],
+  "hardwareValidation": "Not installed or tested on hardware in this release build.",
+  "harmonyStatus": "Local only: debug provisioning for two existing devices; general installation package pending.",
+  "firmwareStatus": "Local only: vehicle RC with ordinary power control disabled until hardware validation."
+}
