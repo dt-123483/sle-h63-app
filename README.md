@@ -11,9 +11,9 @@
 | 机车 / 门锁 | 最多 8 把 | 最多 12 张 | 首次兑换起 30 分钟 |
 
 > [!NOTE]
-> **[公开下载 · Android 2.4.60](https://github.com/dt-123483/sle-h63-app/releases/tag/v2.4.60)**　[版本说明](./RELEASE_NOTES.md) · [APK 校验值](./SHA256SUMS.txt)
+> **本仓库仅保留文字资料。** 闪钥 Android 2.4.60 安装包已下架，目前不提供 App 安装包或控制板固件下载。
 >
-> 下文介绍 **闪钥 3.0.50** 配套 App 和 H63 固件的功能。3.0.50 的 Android、鸿蒙安装包和控制板固件尚未公开。公开版 APK 不含固件，功能和兼容性请以对应版本说明为准。
+> 下文以闪钥 3.0.50 为例。使用旧版的读者可查阅 [Android 2.4.60 版本记录](./RELEASE_NOTES.md)和[历史校验值](./SHA256SUMS.txt)。
 
 ## 固件升级与恢复
 
@@ -98,6 +98,6 @@
 
 闪钥自有 App 代码将在源码公开时采用 [GNU 通用公共许可证第 3 版（GPL-3.0）](https://www.gnu.org/licenses/gpl-3.0.html)。具体适用版本和范围以随源码发布的许可文件为准。
 
-[Android 2.4.60](https://github.com/dt-123483/sle-h63-app/releases/tag/v2.4.60) 目前提供安装包和校验资料，对应源码暂未公开。本说明不改变现有安装包、控制板固件、硬件设计及文档（含 Wiki）的授权范围。
+[Android 2.4.60](./RELEASE_NOTES.md) 的对应源码暂未公开。本说明不改变已发行版本、控制板固件、硬件设计及文档（含 Wiki）的授权范围。
 
 SDK 和第三方组件保留各自的版权与许可，详见[第三方许可索引](./THIRD_PARTY_NOTICES.md)。
