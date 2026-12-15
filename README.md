@@ -19,6 +19,8 @@
 
 [新板首次烧录](./docs/firmware.md#首次烧录) · [救砖与恢复](./docs/firmware.md#救砖与恢复) · [BurnTool 下载、接线与操作](./docs/firmware.md#小熊派-burntool-烧录步骤)
 
+需要清空控制板并重新授权时，可通过 [闪钥 App 恢复出厂](./docs/firmware.md#软件恢复出厂)或[板上 P5 按钮恢复出厂](./docs/firmware.md#硬件恢复出厂)。两种方式都会清除本板全部授权，保留固件版本。只想重置手机上的闪钥，请看[清除本机 App 数据](./docs/firmware.md#仅清除本机-app-数据)。
+
 ## 一块控制板，两种场景
 
 ### 🏍️ 机车
