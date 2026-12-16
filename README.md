@@ -16,11 +16,14 @@
 
 | 用途 | 文件 | 适用条件 |
 | --- | --- | --- |
+| 整套下载 | [Android 与固件合包 ZIP](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-3.0.50-Public.zip) | 含 APK、首烧包、应用恢复包、OTA、许可和使用说明。PCB 资料另列。 |
 | 手机安装 | [Android APK](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-Android-3.0.50.apk) | Android 8.0 及以上，支持低功耗蓝牙。已有同签名版本请覆盖安装，保留手机钥匙。 |
 | 空白板首烧 | [FirstFlash.fwpkg](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50-FirstFlash.fwpkg) | 已核对 PCB、模组和容量的空白板。包含启动程序、分区配置、应用及初始数据。 |
 | 修复板端应用 | [AppRecovery.fwpkg](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50-AppRecovery.fwpkg) | 已装本公开版，启动程序、分区及板端数据完好。仅写应用区。 |
 | 无线升级 | [签名 OTA](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50.ota) | 仅用于兼容的更低版本公开固件。刚首烧的 3.0.50 无需再装。 |
 | 制板与焊接 | [Gerber 打板包](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Gerber.zip) · [交互式 BOM](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-iBOM.zip) · [原理图 PDF](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Schematic.pdf) | 当前测试板 PCB1 v1.2。BOM 先解压，再用浏览器打开 HTML。 |
+
+**同版更新**　Android 安装包于 2026 年 12 月 16 日 18:31（北京时间）重新构建，沿用 3.0.50 版本号和原发行证书。三份固件的内容与首次发布时完全一致。已安装 3.0.50 的用户无需重装或重新刷板。
 
 [全部附件](https://github.com/dt-123483/sle-h63-app/releases/tag/v3.0.50) · [SHA-256 校验值](./SHA256SUMS.txt) · [发行清单](./release-manifest.json) · [系统框图与接线勘误](./docs/hardware.md#系统框图)
 

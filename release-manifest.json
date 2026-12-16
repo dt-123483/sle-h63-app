@@ -5,11 +5,10 @@
   "minSdk": 26,
   "targetSdk": 36,
   "apk": "Shanyao-Android-3.0.50.apk",
-  "apkSha256": "9d18c207579db14d9d932eb90e046fc5511bb40f8260a1b48549f5938fe7a65a",
+  "apkSha256": "d217f809fa5a7c06b20a654ef3ab0264af566fe96905ae91bdd4bb49ae826953",
   "signerCertificateSha256": "4e8ddd0f65115441603b8a918a0880af580402a04ed8c9b1e5beec262dc726c7",
   "v2Signed": true,
   "embeddedFirmware": false,
-  "tag": "v3.0.50",
   "prerelease": true,
   "platforms": [
     "Android",
@@ -36,7 +35,7 @@
       "name": "Shanyao-Android-3.0.50.apk",
       "kind": "android",
       "bytes": 30888659,
-      "sha256": "9d18c207579db14d9d932eb90e046fc5511bb40f8260a1b48549f5938fe7a65a"
+      "sha256": "d217f809fa5a7c06b20a654ef3ab0264af566fe96905ae91bdd4bb49ae826953"
     },
     {
       "name": "Shanyao-Android-3.0.50-NOTICES.txt",
@@ -85,6 +84,30 @@
       "kind": "schematic",
       "bytes": 360439,
       "sha256": "45826968f513dac71a35e0c522ed6c918171723ba94a6ea1b33df88027e400de"
+    },
+    {
+      "name": "Shanyao-H63-3.0.50-Public.zip",
+      "kind": "android-and-firmware-bundle",
+      "bytes": 23358990,
+      "sha256": "5134ed6a0a32f78eff8db9d14c6ad25536cd2487e21b386199820523ef7719d1"
     }
-  ]
+  ],
+  "apkBuiltAtBeijing": "2026-12-16 18:31:24+08:00",
+  "buildVerification": {
+    "firmwareCompiledSourceFiles": 77,
+    "firmwareTests": 324,
+    "radioTestGroups": 4,
+    "sdkTestGroups": 2,
+    "androidTests": 157,
+    "compiledFirmwareMatchesOriginal": true,
+    "signedFirmwareFilesMatchOriginal": true,
+    "originalSignedApplicationAndOtaReused": true,
+    "firmwareBinarySha256": "840029352b9be73b71eaf839da392d1f1779b05833c577bc999d6fb1415a8a01",
+    "otaType": "H63P",
+    "androidReleaseCertificateMatches": true,
+    "androidOtaFileVerificationPassed": true,
+    "boardFlashed": false,
+    "apkInstallationTested": false
+  },
+  "tag": "v3.0.50"
 }
