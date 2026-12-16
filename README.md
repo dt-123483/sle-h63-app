@@ -12,7 +12,7 @@
 
 ## 下载 3.0.50 公开测试版
 
-**第一次做板？** 先核对 [PCB1 v1.2 硬件说明](./docs/hardware.md)，用小熊派 BurnTool 给空白板写入 **FirstFlash**，再安装闪钥并[现场认领](./docs/firmware.md#首次认领与重新认领)。同版 BM-H63（WS63，4 MiB Flash）空白板共用一个首烧包，各板独立保存钥匙和设置。
+**第一次做板？** 先核对 [主控板与 NFC 天线板说明](./docs/hardware.md)，用小熊派 BurnTool 给空白板写入 **FirstFlash**，再安装闪钥并[现场认领](./docs/firmware.md#首次认领与重新认领)。同版 BM-H63（WS63，4 MiB Flash）空白板共用一个首烧包，各板独立保存钥匙和设置。
 
 | 用途 | 文件 | 适用条件 |
 | --- | --- | --- |
@@ -21,7 +21,8 @@
 | 空白板首烧 | [FirstFlash.fwpkg](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50-FirstFlash.fwpkg) | 已核对 PCB、模组和容量的空白板。包含启动程序、分区配置、应用及初始数据。 |
 | 修复板端应用 | [AppRecovery.fwpkg](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50-AppRecovery.fwpkg) | 已装本公开版，启动程序、分区及板端数据完好。仅写应用区。 |
 | 无线升级 | [签名 OTA](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50.ota) | 仅用于兼容的更低版本公开固件。刚首烧的 3.0.50 无需再装。 |
-| 制板与焊接 | [Gerber 打板包](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Gerber.zip) · [交互式 BOM](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-iBOM.zip) · [原理图 PDF](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Schematic.pdf) | 当前测试板 PCB1 v1.2。BOM 先解压，再用浏览器打开 HTML。 |
+| 主控板 PCB1 v1.2 | [主控板 Gerber](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Gerber.zip) · [交互式 BOM](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-iBOM.zip) · [原理图 PDF](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Schematic.pdf) | BOM 解压后用浏览器打开 HTML。 |
+| NFC 天线板 v1.2 | [NFC 天线板 Gerber](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-NFC-v1.2-Gerber.zip) | 板框约 44 × 22 mm，J1 接主控板 P4。两块板请分别提交打板文件。 |
 
 **同版更新**　Android 安装包于 2026 年 12 月 16 日 18:31（北京时间）重新构建，沿用 3.0.50 版本号和原发行证书。三份固件的内容与首次发布时完全一致。已安装 3.0.50 的用户无需重装或重新刷板。
 

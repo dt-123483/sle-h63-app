@@ -19,7 +19,7 @@ Android 安装包于 2026 年 12 月 16 日 18:31（北京时间）重新构建�
 
 - **Android**　沿用原发行证书。成员登记 NFC 卡时可查看重复卡的原归属。车身姿态方向由同板授权手机共用。升级页从手机手动选取签名固件，APK 未内置固件。
 - **H63 固件**　同版空白板共用一份完整首烧包，各板独立认领。应用恢复包仅供已安装此公开版、启动与板端数据均完好的设备使用。OTA 需要版本递增，不能将旧单板专用固件转换为公开版。
-- **PCB1 v1.2**　提供同一版打板文件、交互式 BOM、原理图和[系统框图](./docs/hardware.md)。请留意 P5 按键行为勘误。
+- **硬件 v1.2**　[主控板 PCB1](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Gerber.zip)和[NFC 天线板 Gerber](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-NFC-v1.2-Gerber.zip)分别提供打板文件。主控板另附交互式 BOM、原理图和[系统框图](./docs/hardware.md#系统框图)。接线前请核对[天线接口](./docs/hardware.md#nfc-天线板接线)与 P5 按键说明。
 
 已核对 Android 发行签名、包内固件版本和分区、首烧包与 OTA 应用内容的一致性。公开版尚未完成空白板实烧、实机联调及带载验证。运动标定仍在测试中。
 

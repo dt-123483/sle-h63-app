@@ -74,6 +74,12 @@
       "sha256": "b19c7e94a56be670b2294a543aca19fe95db7cc45a727f33f16bef38ca0ed722"
     },
     {
+      "name": "H63-NFC-v1.2-Gerber.zip",
+      "kind": "nfc-antenna-gerber-and-drill",
+      "bytes": 21111,
+      "sha256": "9266beda332f07d09ba73d5793bbaaebbdc52b430a26bb45da77122273dd6ff3"
+    },
+    {
       "name": "H63-PCB1-v1.2-iBOM.zip",
       "kind": "interactive-bom-html",
       "bytes": 24410184,

@@ -1,15 +1,27 @@
-# 闪钥 H63 · PCB1 v1.2 硬件资料
+# 闪钥 H63 · 主控板与 NFC 天线板 v1.2
 
-本页对应当前测试板。U1 使用 BM-H63 模组，主控为 WS63，Flash 容量为 4 MiB。制板、焊接和首烧请使用同一版资料。
+主控板 PCB1 使用 BM-H63 模组，主控为 WS63，Flash 容量为 4 MiB。外置 NFC 天线板通过 J1 连接主控板的 P4。**两块板各有一份 Gerber 压缩包，请分开下单。**
 
 | 要做什么 | 下载 | 使用方法 |
 | --- | --- | --- |
-| 下单制板 | [Gerber 与钻孔文件](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Gerber.zip) | ZIP 内含正反面铜层、丝印、阻焊、钢网、板框、钻孔和飞针测试资料。上传前先在制板预览中核对板框、孔和层别。 |
-| 找位号、核对焊接方向 | [交互式 BOM](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-iBOM.zip) | 解压到本地，用桌面浏览器打开 HTML，按位号搜索并切换正反面。原始网页较大，请等板图加载完成。 |
-| 查接线与电路 | [原理图 PDF](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Schematic.pdf) | 接线前对照板上丝印和下方 P5 说明。 |
-| 首次装程序 | [小熊派 BurnTool 首烧指南](./firmware.md#首次烧录) | 使用 3.0.50 的 FirstFlash 完整包。先隔离继电器触点。 |
+| 制作主控板 PCB1 | [主控板 Gerber 与钻孔文件](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Gerber.zip) | 预览时核对板框、孔位和层别。 |
+| 制作 NFC 天线板 | [NFC 天线板 Gerber](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-NFC-v1.2-Gerber.zip) | 板框约 44 × 22 mm。ZIP 内含双面铜层、板框、钻孔和飞针测试资料。 |
+| 查主控板位号与焊接方向 | [交互式 BOM](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-iBOM.zip) | 解压到本地，用桌面浏览器打开 HTML，按位号搜索并切换正反面。原始网页较大，请等板图加载完成。 |
+| 查主控板接线与电路 | [原理图 PDF](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Schematic.pdf) | 接线前对照板上丝印和下方 P5 说明。 |
+| 主控板首次烧录 | [小熊派 BurnTool 首烧指南](./firmware.md#首次烧录) | 使用 3.0.50 的 FirstFlash 完整包。先隔离继电器触点。 |
 
 [发布页](https://github.com/dt-123483/sle-h63-app/releases/tag/v3.0.50) · [文件校验值](../SHA256SUMS.txt) · [中文手册](https://github.com/dt-123483/sle-h63-app/wiki)
+
+## NFC 天线板接线
+
+读卡芯片 SI522A 位于主控板 U4。外置天线板只需连接两路天线信号，无需单独烧录固件。断电后按引脚编号核对线束。
+
+| 主控板 P4 | 天线板 J1 | 信号 |
+| --- | --- | --- |
+| 1 脚 | 1 脚 | ANT1 |
+| 2 脚 | 2 脚 | ANT2 |
+
+天线板上的 C1、C2 属于天线匹配电路。下载表中的交互式 BOM 和原理图对应主控板，请勿按主控板的同名位号选配天线板元件。
 
 ## 接口与接线
 
@@ -19,7 +31,7 @@
 | CN2、K1 | 继电器输出 | 测试接法为 COM＋NO，接通即上电。仅用于 12 V、低于 1 A 的指定控制支路。NC 已引出，当前 App 不提供切换。 |
 | P3 | UART0 维护口 | 1 为 3.3 V，2 为 GND，3 为主控 TX，4 为主控 RX。只接地和交叉收发线，供电脚悬空，使用 3.3 V 逻辑电平。 |
 | JP1 | 外部看门狗复位 | 按原理图，串口首烧前断电取下跳帽，确认程序正常喂狗后再断电装回。日常 OTA 保持跳帽接好。 |
-| P4、U4 | NFC 线圈和读卡 | 接配套外置线圈。首次认领和登记日常卡是两次不同操作。 |
+| P4、U4 | NFC 天线和读卡 | 参见[天线板接线](#nfc-天线板接线)。首次认领与日常卡登记分开进行。 |
 | P5 | 本地按键 | 1 为 SW，2 为 GND，只接无源触点。**禁止接入 12 V。** |
 | P2 | 指纹扩展 | 预留接口，当前固件未启用。 |
 
