@@ -1,38 +1,90 @@
 {
   "applicationId": "com.decsle.doorlock",
-  "versionName": "2.4.60",
-  "versionCode": 2004060,
-  "builtAtBeijing": "2026-11-16 18:07:01+08:00",
-  "apk": "DEC-SLE-Android-2.4.60.apk",
-  "apkSha256": "a8cc32e4ae2657b2b320c23c38f64cf5dc8beb34554eb965d6a9727eba21fe5c",
-  "signed": true,
-  "signerCertificateSha256": "4e8ddd0f65115441603b8a918a0880af580402a04ed8c9b1e5beec262dc726c7",
-  "applicationFlags": {
-    "debuggable": false,
-    "testOnly": false,
-    "allowBackup": false
-  },
-  "tests": {
-    "tests": 68,
-    "failures": 0,
-    "errors": 0,
-    "skipped": 0
-  },
-  "lintErrors": 0,
-  "lintWarnings": 44,
-  "embeddedFirmware": false,
-  "packagedSigningMaterials": false,
-  "signatureExit": 0,
-  "dependencyVerification": "strict",
-  "dependencyResolution": "offline-existing-verified-cache",
-  "deviceOperations": false,
-  "bytes": 7895831,
+  "versionName": "3.0.50",
+  "versionCode": 3000050,
   "minSdk": 26,
   "targetSdk": 36,
-  "publishedPlatforms": [
-    "Android"
+  "apk": "Shanyao-Android-3.0.50.apk",
+  "apkSha256": "9d18c207579db14d9d932eb90e046fc5511bb40f8260a1b48549f5938fe7a65a",
+  "signerCertificateSha256": "4e8ddd0f65115441603b8a918a0880af580402a04ed8c9b1e5beec262dc726c7",
+  "v2Signed": true,
+  "embeddedFirmware": false,
+  "tag": "v3.0.50",
+  "prerelease": true,
+  "platforms": [
+    "Android",
+    "H63 PCB1"
   ],
-  "hardwareValidation": "Not installed or tested on hardware in this release build.",
-  "harmonyStatus": "Local only: debug provisioning for two existing devices; general installation package pending.",
-  "firmwareStatus": "Local only: vehicle RC with ordinary power control disabled until hardware validation."
+  "board": {
+    "pcb": "H63 PCB1 v1.2",
+    "module": "BM-H63",
+    "soc": "WS63",
+    "flashBytes": 4194304,
+    "layout": 2
+  },
+  "firmware": {
+    "version": "3.0.50",
+    "versionCode": 3000050,
+    "initialPackage": "Blank matching boards only. No pre-existing device-specific provisioning.",
+    "recoveryPackage": "Only for an existing public 3.0.50 installation with working boot, layout and device data.",
+    "ota": "Matching public firmware only. Requires a strictly newer version than the one running.",
+    "firstFlashOnHardwareVerified": false,
+    "roadUseVerified": false
+  },
+  "assets": [
+    {
+      "name": "Shanyao-Android-3.0.50.apk",
+      "kind": "android",
+      "bytes": 30888659,
+      "sha256": "9d18c207579db14d9d932eb90e046fc5511bb40f8260a1b48549f5938fe7a65a"
+    },
+    {
+      "name": "Shanyao-Android-3.0.50-NOTICES.txt",
+      "kind": "android-notices",
+      "bytes": 20632,
+      "sha256": "c0e2e9c60c0aba1dfd06f69e3ded2e9f8f8c6f19aaac2f2031c2dc309e5855a0"
+    },
+    {
+      "name": "Shanyao-H63-PCB1-3.0.50-FirstFlash.fwpkg",
+      "kind": "empty-board-initialization",
+      "bytes": 1642216,
+      "sha256": "86069e77bcb3faf5479cc1646fc7579f86d1ff4a06edf76bdb23db4135d35859"
+    },
+    {
+      "name": "Shanyao-H63-PCB1-3.0.50-AppRecovery.fwpkg",
+      "kind": "public-application-recovery",
+      "bytes": 1514644,
+      "sha256": "71e890d93722e77705a780c786b2479cf4acd79c81a76f73b607bfd7fa941862"
+    },
+    {
+      "name": "Shanyao-H63-PCB1-3.0.50.ota",
+      "kind": "public-ota",
+      "bytes": 1055904,
+      "sha256": "abb141175e2c72c10160c15a3ccc4e117d96cba9995d15300e4b0638c1680b26"
+    },
+    {
+      "name": "Shanyao-H63-PCB1-3.0.50-NOTICES.txt",
+      "kind": "firmware-notices",
+      "bytes": 28045,
+      "sha256": "f8857dd9e234c2a724acea83633b938657faabd7c15da78f1adc19a83584f196"
+    },
+    {
+      "name": "H63-PCB1-v1.2-Gerber.zip",
+      "kind": "gerber-and-drill",
+      "bytes": 226005,
+      "sha256": "b19c7e94a56be670b2294a543aca19fe95db7cc45a727f33f16bef38ca0ed722"
+    },
+    {
+      "name": "H63-PCB1-v1.2-iBOM.zip",
+      "kind": "interactive-bom-html",
+      "bytes": 24410184,
+      "sha256": "ad7480b8b4be1836a54054c3f90da4b02d1965df5ee38b9c000a903a294f101a"
+    },
+    {
+      "name": "H63-PCB1-v1.2-Schematic.pdf",
+      "kind": "schematic",
+      "bytes": 360439,
+      "sha256": "45826968f513dac71a35e0c522ed6c918171723ba94a6ea1b33df88027e400de"
+    }
+  ]
 }

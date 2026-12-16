@@ -1,0 +1,6 @@
+*.md text eol=lf
+/archive/2.4.60/* -text
+/SHA256SUMS.txt -text
+/release-manifest.json -text
+/licenses/Shanyao-*.txt -text
+*.png binary

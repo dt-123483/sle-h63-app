@@ -10,10 +10,22 @@
 | :---: | :---: | :---: | :---: |
 | 机车 / 门锁 | 最多 8 把 | 最多 12 张 | 首次兑换起 30 分钟 |
 
-> [!NOTE]
-> **本仓库仅保留文字资料。** 闪钥 Android 2.4.60 安装包已下架，目前不提供 App 安装包或控制板固件下载。
->
-> 下文以闪钥 3.0.50 为例。使用旧版的读者可查阅 [Android 2.4.60 版本记录](./RELEASE_NOTES.md)和[历史校验值](./SHA256SUMS.txt)。
+## 下载 3.0.50 公开测试版
+
+**第一次做板？** 先核对 [PCB1 v1.2 硬件说明](./docs/hardware.md)，用小熊派 BurnTool 给空白板写入 **FirstFlash**，再安装闪钥并[现场认领](./docs/firmware.md#首次认领与重新认领)。同版 BM-H63（WS63，4 MiB Flash）空白板共用一个首烧包，各板独立保存钥匙和设置。
+
+| 用途 | 文件 | 适用条件 |
+| --- | --- | --- |
+| 手机安装 | [Android APK](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-Android-3.0.50.apk) | Android 8.0 及以上，支持低功耗蓝牙。已有同签名版本请覆盖安装，保留手机钥匙。 |
+| 空白板首烧 | [FirstFlash.fwpkg](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50-FirstFlash.fwpkg) | 已核对 PCB、模组和容量的空白板。包含启动程序、分区配置、应用及初始数据。 |
+| 修复板端应用 | [AppRecovery.fwpkg](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50-AppRecovery.fwpkg) | 已装本公开版，启动程序、分区及板端数据完好。仅写应用区。 |
+| 无线升级 | [签名 OTA](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/Shanyao-H63-PCB1-3.0.50.ota) | 仅用于兼容的更低版本公开固件。刚首烧的 3.0.50 无需再装。 |
+| 制板与焊接 | [Gerber 打板包](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Gerber.zip) · [交互式 BOM](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-iBOM.zip) · [原理图 PDF](https://github.com/dt-123483/sle-h63-app/releases/download/v3.0.50/H63-PCB1-v1.2-Schematic.pdf) | 当前测试板 PCB1 v1.2。BOM 先解压，再用浏览器打开 HTML。 |
+
+[全部附件](https://github.com/dt-123483/sle-h63-app/releases/tag/v3.0.50) · [SHA-256 校验值](./SHA256SUMS.txt) · [发行清单](./release-manifest.json) · [系统框图与接线勘误](./docs/hardware.md#系统框图)
+
+> [!WARNING]
+> 公开版尚未在空白板上完成 BurnTool 实烧和首次认领验证，仅供隔离台架测试。**已有单板专用固件的设备请保留原配套包和钥匙。** 即使 PCB 完全相同，也无法用本次 OTA 直接切换到公开版。用首烧包覆盖可能丢失授权或导致无法认领。
 
 ## 固件升级与恢复
 
@@ -28,7 +40,7 @@
 ### 🏍️ 机车
 
 - **靠近解锁**　开启蓝牙无感解锁，带着手机离开一段距离再回到车旁，控制板会核验钥匙并判断能否上电。也可以在首页手动上下电，或使用已登记的 NFC 卡。
-- **查看车况**　首页并排显示电瓶电压、车身姿态和当前状态。直立与左倾参考保存在控制板上，同一辆车的授权手机可共用这组参考。**运动标定仍在测试中**，首页「当前状态」暂时显示「待标定」。
+- **查看车况**　首页并排显示电瓶电压、车身姿态和当前状态。电压读数仅作定性参考，误差约 **±0.2 V**。直立与左倾参考保存在控制板上，同一辆车的授权手机可共用这组参考。**运动标定仍在测试中**，首页「当前状态」暂时显示「待标定」。
 - **停车上锁**　控制板独立计时。即便是手动或刷卡上电，只要本次启用了无感钥匙，控制板也会等参与的钥匙全部远离后再判断能否下电。
 
 ### 🚪 门锁
@@ -78,7 +90,7 @@
 | HarmonyOS | 支持 BLE，具备相应硬件和系统能力的设备也可通过星闪（SLE）连接。 |
 | H63 控制板 | WS63 主控核验钥匙、管理权限和控制继电器。SI522A 读取 NFC 卡，BMI270 采集姿态与振动，NS2016 采集电压。 |
 
-两端的后台无感解锁均使用蓝牙，运行受系统省电和后台策略影响。手机签名钥匙由系统密钥服务保管，已认证的业务报文采用 AES-256-GCM 加密。无线升级包按控制板匹配，安装前由 App 和控制板核验签名。
+受系统能力限制，星闪暂不支持后台无感解锁。两端的无感解锁均使用蓝牙，运行受系统省电和后台策略影响。本次提供 Android 安装包，鸿蒙安装包暂未公开。
 
 ## 免责声明
 
@@ -98,6 +110,6 @@
 
 闪钥自有 App 代码将在源码公开时采用 [GNU 通用公共许可证第 3 版（GPL-3.0）](https://www.gnu.org/licenses/gpl-3.0.html)。具体适用版本和范围以随源码发布的许可文件为准。
 
-[Android 2.4.60](./RELEASE_NOTES.md) 的对应源码暂未公开。本说明不改变已发行版本、控制板固件、硬件设计及文档（含 Wiki）的授权范围。
+本次公开的是安装包、固件和硬件资料。Android 3.0.50 和 [2.4.60](./RELEASE_NOTES.md#android-2460-版本记录) 的源码暂未公开。上述许可计划不改变已发行版本、控制板固件、硬件设计及文档（含 Wiki）的授权范围。
 
 SDK 和第三方组件保留各自的版权与许可，详见[第三方许可索引](./THIRD_PARTY_NOTICES.md)。
